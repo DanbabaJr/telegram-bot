@@ -15,6 +15,7 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lockfile:check": "node scripts/check-lockfile.mjs",
+    "root-configs:check": "node scripts/check-root-configs.mjs",
     "lockfile:reproduce": "node scripts/check-lockfile.mjs --reproduce",
     "test": "npm run build && node --test --test-timeout=120000 tests/*.test.mjs",
     "test:mock": "npm run build && node --test --test-timeout=120000 tests/mock-*.test.mjs",
