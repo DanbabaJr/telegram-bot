@@ -38,6 +38,7 @@ for every push and pull request.
 npm run scan:secrets  # fail-fast scan for secret-shaped strings (CI runs it first)
 npm run check:root-files  # tracked root files must be on the reviewed allowlist
 npm run check:config-refs # root config files must be referenced by a script or tool
+npm run scripts:check # fail when a package.json script points at a missing entry file
 npm run typecheck     # no-emit TypeScript check (tsc -p tsconfig.json --noEmit)
 npm run build         # compile src/ -> dist/
 npm test              # build, then run every tests/*.test.mjs with node's built-in runner
